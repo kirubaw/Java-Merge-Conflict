@@ -2,4 +2,5 @@
 
 This project demonstrates Git collaboration.
 
-Welcome to our project.
+Welcome to Collaborative Programming.
+
